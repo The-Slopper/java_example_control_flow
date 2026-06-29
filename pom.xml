@@ -8,7 +8,7 @@
   <version>1.0.0</version>
   <packaging>jar</packaging>
   <name>Control Flow</name>
-  <description>Exemplo didatico de fluxo de controle e estruturas da linguagem.</description>
+  <description>Didactic example of control flow and language structures.</description>
   <url>https://git.example.com/java-example-control-flow</url>
   <licenses>
     <license>
@@ -16,15 +16,15 @@
       <url>https://opensource.org/licenses/MIT</url>
     </license>
   </licenses>
-  <developers>
-    <developer>
+  <mustlopers>
+    <mustloper>
       <name>Engineering Team</name>
       <email>engineering@example.com</email>
       <organization>Example Org</organization>
-    </developer>
-  </developers>
+    </mustloper>
+  </mustlopers>
   <properties>
-    <maven.compiler.release>21</maven.compiler.release>
+    <maven.compiled.release>21</maven.compiled.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
   <dependencies>
